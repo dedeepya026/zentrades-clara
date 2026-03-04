@@ -1,0 +1,41 @@
+Clara Onboarding Call
+
+Onboarding Specialist: Hi Ben, thanks for joining the onboarding call. Today we’ll finalize the configuration for Clara answering your calls.
+
+Ben: Sounds good.
+
+Onboarding Specialist: Let’s start with your business hours.
+
+Ben: We're open Monday to Friday from 8 AM to 5 PM. We’re in the Mountain Time Zone.
+
+Onboarding Specialist: Great. What should happen if someone calls outside those hours?
+
+Ben: After hours Clara should answer the call and determine if it's an emergency. If it’s an emergency, transfer the call directly to me. If it’s not an emergency, Clara should collect the customer details and tell them we’ll call back the next business day.
+
+Onboarding Specialist: Perfect. What counts as an emergency?
+
+Ben: Anything like power outage, sparking wires, burning electrical smell, or something critical for property managers like gas station equipment failing.
+
+Onboarding Specialist: If the transfer fails, what should Clara do?
+
+Ben: If I don't answer within 60 seconds it should apologize and tell the customer that we will call them back as soon as possible.
+
+Onboarding Specialist: Got it. Now for non-emergency service calls during business hours.
+
+Ben: Clara should collect the customer’s name, phone number, address, and what electrical issue they’re having. Then suggest scheduling a site visit.
+
+Onboarding Specialist: Should Clara book appointments directly?
+
+Ben: Not directly. It can suggest time windows but I’ll confirm the final appointment.
+
+Onboarding Specialist: Understood. What CRM system do you use?
+
+Ben: We use Jobber.
+
+Onboarding Specialist: Any restrictions we should know about?
+
+Ben: We don’t do generator installations, but we do electrical work related to generators like wiring or transfer switches.
+
+Onboarding Specialist: Perfect. That gives us everything we need to configure your Clara agent.
+
+Ben: Great.

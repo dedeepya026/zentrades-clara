@@ -1,0 +1,71 @@
+{
+  "account_id": "bens-electric",
+
+  "company_name": "Ben's Electric",
+
+  "business_hours": {
+    "days": null,
+    "start": null,
+    "end": null,
+    "timezone": null
+  },
+
+  "office_address": null,
+
+  "services_supported": [
+    "electrical service calls",
+    "lighting repair",
+    "panel upgrades",
+    "EV charger installation",
+    "hot tub electrical hookup",
+    "troubleshooting electrical issues",
+    "commercial electrical projects",
+    "residential electrical work",
+    "tenant improvement electrical work"
+  ],
+
+  "emergency_definition": [
+    "power outage",
+    "sparking wires",
+    "critical electrical failures for property managers"
+  ],
+
+  "emergency_routing_rules": {
+    "primary_contact": "Ben (owner)",
+    "fallback": "defer to other contractors if unavailable"
+  },
+
+  "non_emergency_routing_rules": {
+    "action": "collect caller information and schedule service or estimate"
+  },
+
+  "call_transfer_rules": {
+    "timeout_seconds": null,
+    "retry": null,
+    "transfer_conditions": [
+      "emergency call",
+      "caller specifically asks to speak with Ben",
+      "preferred contractor contacts"
+    ]
+  },
+
+  "integration_constraints": [
+    "Company uses Jobber CRM",
+    "Jobber integration not yet available but planned"
+  ],
+
+  "after_hours_flow_summary": "AI answers calls after hours, collects information, and schedules calls or routes emergency calls to Ben.",
+
+  "office_hours_flow_summary": "AI answers calls, collects customer details, determines job type, schedules site visits or service requests.",
+
+  "questions_or_unknowns": [
+    "Exact business hours not specified",
+    "Timezone not specified",
+    "Office address not mentioned",
+    "Exact dispatch routing hierarchy unknown",
+    "Preferred call transfer timeout unknown",
+    "Exact service coverage area not specified"
+  ],
+
+  "notes": "Generated from demo call transcript. Client is a small electrical contractor with 3 vans, subcontractors, and uses Jobber CRM."
+}

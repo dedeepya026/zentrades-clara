@@ -1,0 +1,69 @@
+{
+  "account_id": "bens-electric",
+
+  "company_name": "Ben's Electric",
+
+  "business_hours": {
+    "days": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "start": "08:00",
+    "end": "17:00",
+    "timezone": "America/Denver"
+  },
+
+  "office_address": null,
+
+  "services_supported": [
+    "electrical troubleshooting",
+    "lighting repair",
+    "panel upgrades",
+    "EV charger installation",
+    "hot tub electrical hookup",
+    "commercial electrical work",
+    "residential electrical work"
+  ],
+
+  "emergency_definition": [
+    "power outage",
+    "sparking wires",
+    "burning electrical smell",
+    "critical equipment failure for property managers"
+  ],
+
+  "emergency_routing_rules": {
+    "transfer_to": "Ben (owner)",
+    "transfer_timeout_seconds": 60,
+    "fallback": "collect details and assure callback"
+  },
+
+  "non_emergency_routing_rules": {
+    "collect_details": [
+      "caller_name",
+      "phone_number",
+      "service_address",
+      "problem_description"
+    ],
+    "action": "suggest scheduling site visit"
+  },
+
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "retry": "none",
+    "fallback_message": "Ben will call you back shortly"
+  },
+
+  "integration_constraints": [
+    "CRM system: Jobber",
+    "Direct Jobber integration coming soon"
+  ],
+
+  "after_hours_flow_summary": "Clara answers calls, determines if issue is emergency, transfers emergency calls to Ben, otherwise collects details for follow-up next business day.",
+
+  "office_hours_flow_summary": "Clara answers calls, collects caller details, identifies job type, suggests scheduling service visit.",
+
+  "questions_or_unknowns": [
+    "office address still not specified",
+    "service coverage area not specified"
+  ],
+
+  "notes": "Updated based on onboarding call configuration."
+}
